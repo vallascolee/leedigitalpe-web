@@ -1,554 +1,559 @@
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LeeDigitalPE | Tu Landing Page + Catálogo WhatsApp lista en 48 horas</title>
-    <meta name="description" content="Lanza tu Landing Page Profesional con dominio .com propio y catálogo directo a WhatsApp en 48 horas. Cierra más ventas en Navidad, Año Nuevo y arranca 2027 con presencia web en Lima, Perú.">
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
-    <!-- Lucide Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        display: ['Plus Jakarta Sans', 'sans-serif'],
-                    },
-                    colors: {
-                        brand: {
-                            dark: '#090D16',
-                            card: '#111827',
-                            gold: '#F59E0B',
-                            goldLight: '#FCD34D',
-                            emerald: '#10B981',
-                            emeraldDark: '#059669'
-                        }
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .hero-glow {
-            background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.16) 0%, rgba(245, 158, 11, 0.09) 42%, rgba(9, 13, 22, 0) 75%);
-        }
-        .gold-gradient-text {
-            background: linear-gradient(135deg, #FDE68A 0%, #F59E0B 50%, #D97706 100%);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .phone-shadow {
-            box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.85), 0 0 35px rgba(16, 185, 129, 0.18);
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeeDigitalPE | Tu Landing Page + Catálogo WhatsApp lista en 48 horas</title>
+  <meta name="description" content="Vende más esta Navidad y Año Nuevo y arranca el 2027 con tu propio dominio .com, precios claros y pedidos directos a tu WhatsApp sin pagar comisiones." />
+
+  <!-- Open Graph para compartir en WhatsApp y Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.leedigitalpe.com/" />
+  <meta property="og:title" content="LeeDigitalPE | Tu Landing Page + Catálogo WhatsApp lista en 48 horas" />
+  <meta property="og:description" content="Vende más esta Navidad y Año Nuevo y arranca el 2027 con tu propio dominio .com, precios claros y pedidos directos a tu WhatsApp sin pagar comisiones." />
+  
+  <!-- Favicon SVG personalizado LeeDigitalPE -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2310b981'/%3E%3Cstop offset='100%25' stop-color='%23047857'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M19 15h9v26h17v8H19z' fill='%23ffffff'/%3E%3Cpath d='M44 13l2.2 5.3L51.5 20.5l-5.3 2.2L44 28l-2.2-5.3-5.3-2.2 5.3-2.2z' fill='%23fbbf24'/%3E%3C/svg%3E" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #070b14;
+      color: #f8fafc;
+    }
+    .phone-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+    .phone-scroll::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    .phone-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+  </style>
 </head>
-<body class="bg-brand-dark text-slate-100 antialiased selection:bg-brand-emerald selection:text-white">
+<body class="antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
 
-    <!-- Barra Superior de Urgencia -->
-    <div class="bg-gradient-to-r from-emerald-950 via-emerald-900 to-emerald-950 border-b border-emerald-500/30 px-4 py-2 text-center text-xs sm:text-sm font-medium text-emerald-100">
-        <span class="inline-flex items-center gap-2">
-            <span class="h-2 w-2 rounded-full bg-amber-400 animate-ping"></span>
-            <span><strong>CAMPAÑA NAVIDAD & AÑO NUEVO 2027:</strong> Últimos <span id="top-spots" class="text-amber-300 font-bold">4</span> cupos de entrega rápida en 48h en Lima</span>
-        </span>
-    </div>
+  <!-- Barra superior de urgencia -->
+  <div class="bg-gradient-to-r from-emerald-950 via-teal-900 to-emerald-950 border-b border-emerald-500/20 text-center py-2 px-4 text-xs sm:text-sm font-medium text-emerald-200">
+    <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse mr-2"></span>
+    CAMPAÑA NAVIDAD &amp; AÑO NUEVO • <span class="text-white font-semibold">Solo 6 cupos de entrega rápida en 48h en Lima</span>
+  </div>
 
-    <!-- Navbar Minimalista -->
-    <header class="sticky top-0 z-40 bg-brand-dark/90 backdrop-blur-md border-b border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-            <a href="#" class="flex items-center gap-2.5">
-                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-amber-500 flex items-center justify-center text-slate-950 font-display font-extrabold text-lg shadow-lg">
-                    L
-                </div>
-                <div>
-                    <span class="font-display font-bold text-white tracking-tight text-base sm:text-lg block leading-none">LeeDigital<span class="text-amber-400">PE</span></span>
-                    <span class="text-[10px] text-slate-400 tracking-wider">leedigitalpe.com • Lima</span>
-                </div>
-            </a>
-            <div class="flex items-center gap-3">
-                <a href="#demo" class="hidden md:inline-block text-sm text-slate-300 hover:text-white transition px-3 py-2">Simulador Móvil</a>
-                <a href="#precio" class="hidden sm:inline-block text-sm text-slate-300 hover:text-white transition px-3 py-2">Paquete S/ 499</a>
-                <a href="https://wa.me/51925162436?text=Hola%20LeeDigitalPE,%20quiero%20reservar%20mi%20Landing%20Page%20+%20Cat%C3%A1logo%20WhatsApp%20en%2048h." target="_blank" rel="noopener noreferrer" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl transition shadow-lg shadow-emerald-500/20 flex items-center gap-1.5">
-                    <span>WhatsApp Directo</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-            </div>
+  <!-- Navbar -->
+  <header class="sticky top-0 z-40 bg-[#070b14]/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <!-- Marca + Logo SVG -->
+      <a href="#" class="flex items-center gap-3 group">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-700 flex items-center justify-center shadow-lg shadow-emerald-500/20 border border-emerald-400/30 group-hover:scale-105 transition-transform">
+          <svg class="w-6 h-6" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M9 7H13.5V20.5H23V25H9V7Z" fill="white" />
+            <path d="M22.5 6L23.8 9.2L27 10.5L23.8 11.8L22.5 15L21.2 11.8L18 10.5L21.2 9.2L22.5 6Z" fill="#FBBF24" />
+          </svg>
         </div>
-    </header>
+        <div>
+          <span class="block text-base sm:text-lg font-extrabold tracking-tight text-white leading-none">
+            LeeDigital<span class="text-emerald-400">PE</span>
+          </span>
+          <span class="block text-[11px] text-slate-400 mt-0.5">leedigitalpe.com • Lima</span>
+        </div>
+      </a>
 
-    <!-- 1. HERO SECTION -->
-    <section class="relative pt-10 pb-16 sm:pt-16 sm:pb-24 overflow-hidden hero-glow">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 text-center relative z-10">
-            <!-- Badge Superior -->
-            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900/95 border border-amber-500/40 text-amber-300 text-xs sm:text-sm font-bold tracking-wide mb-6 shadow-md">
-                <span>⚡ ENTREGA GARANTIZADA EN 48 HORAS • LIMA, PERÚ</span>
+      <!-- Navegación -->
+      <nav class="flex items-center gap-4 sm:gap-6 text-sm font-medium">
+        <a href="#simulador" class="hidden md:inline-block text-slate-300 hover:text-white transition-colors">Simulador Móvil</a>
+        <a href="#paquete" class="hidden sm:inline-block text-slate-300 hover:text-white transition-colors">Paquete S/ 499</a>
+        <button onclick="openMainWhatsApp('Hola LeeDigitalPE, quiero información para tener mi Landing Page + Catálogo WhatsApp lista en 48 horas.')" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-4 py-2 rounded-lg text-xs sm:text-sm transition-all shadow-lg shadow-emerald-500/20 cursor-pointer">
+          WhatsApp Directo →
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden pt-12 pb-14 sm:pt-16 sm:pb-20 px-4 sm:px-6">
+    <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-emerald-900/20 via-transparent to-transparent pointer-events-none"></div>
+    
+    <div class="max-w-4xl mx-auto text-center relative z-10">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-bold tracking-wide uppercase mb-6">
+        <span>⚡</span> ENTREGA GARANTIZADA EN 48 HORAS • LIMA, PERÚ
+      </div>
+
+      <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white leading-[1.12] mb-6">
+        Tu Landing Page + Catálogo WhatsApp <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-amber-400 to-emerald-400">lista en 48 horas.</span>
+      </h1>
+
+      <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed mb-8">
+        Deja de perder clientes mandando fotos sueltas por chat. Vende más esta Navidad y Año Nuevo y arranca el 2027 con tu propio dominio <strong class="text-white">.com</strong>, precios claros y pedidos directos a tu WhatsApp sin pagar comisiones.
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-10">
+        <button onclick="openMainWhatsApp('Hola LeeDigitalPE, quiero reservar uno de los cupos de 48h para mi Landing Page + Catálogo WhatsApp (S/ 499).')" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-7 py-4 rounded-xl text-base transition-all shadow-xl shadow-emerald-500/25 flex items-center justify-center gap-2 cursor-pointer">
+          <span>💬</span> Pedir mi Web por WhatsApp
+        </button>
+        <a href="#simulador" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-semibold px-7 py-4 rounded-xl text-base border border-slate-700 transition-all flex items-center justify-center gap-2">
+          <span>📱</span> Probar Simulador Móvil
+        </a>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 text-xs sm:text-sm text-slate-400">
+        <div class="flex items-center gap-2">
+          <span class="text-emerald-400 font-bold">✓</span> Tu marca con dominio propio .com
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-emerald-400 font-bold">✓</span> Sin pagos mensuales ocultos
+        </div>
+        <div class="flex items-center gap-2">
+          <span class="text-emerald-400 font-bold">✓</span> Listo para anuncios de Facebook e Instagram
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Simulador Móvil Interactivo -->
+  <section id="simulador" class="py-12 sm:py-16 px-4 sm:px-6 border-t border-slate-800/80 bg-[#090e1a]">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">DEMO INTERACTIVA EN VIVO</span>
+        <h2 class="text-2xl sm:text-4xl font-extrabold text-white mt-2">
+          Mira cómo comprarán tus clientes desde su celular
+        </h2>
+        <p class="text-sm sm:text-base text-slate-400 mt-2">
+          Selecciona un rubro para ver cómo luce tu catálogo móvil con fotos, precios en Soles y pedido directo a WhatsApp.
+        </p>
+      </div>
+
+      <!-- Pestañas de Categorías -->
+      <div id="category-tabs" class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 mb-10">
+        <!-- Se renderiza con JS -->
+      </div>
+
+      <!-- Contenedor 2 columnas: Explicación + Celular -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+        
+        <!-- Columna Izquierda: Beneficios del rubro -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="bg-[#0f172a] border border-slate-800 rounded-2xl p-6 sm:p-7 shadow-xl">
+            <span id="rubro-tag" class="text-xs font-extrabold uppercase tracking-wider text-amber-400">
+              OPTIMIZADO PARA VENTAS RÁPIDAS
+            </span>
+            <h3 id="rubro-title" class="text-xl sm:text-2xl font-extrabold text-white mt-2 leading-snug">
+              Ideal para cerrar regalos de última hora y canastas corporativas
+            </h3>
+            <p id="rubro-desc" class="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
+              En diciembre nadie quiere esperar que le envíes 30 fotos por chat. Con tu catálogo ordenas tus boxes, juguetes y canastas por precio para que te compren en 1 minuto.
+            </p>
+          </div>
+
+          <div class="bg-[#0f172a] border border-slate-800 rounded-2xl p-6 sm:p-7">
+            <h4 class="text-sm sm:text-base font-bold text-white flex items-center gap-2 mb-4">
+              <span class="text-amber-400">⚡</span> Lo que incluye tu vitrina móvil:
+            </h4>
+            <ul class="space-y-3 text-sm text-slate-300">
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+                <span>Fotos nítidas de tus productos con etiquetas de stock y entrega hoy</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+                <span>Precios en Soles (S/) visibles sin rodeos ni consultas repetitivas</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+                <span>Botón individual hacia tu WhatsApp con el nombre del producto ya escrito</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-400 font-bold mt-0.5">✓</span>
+                <span>Enlace directo a tu ubicación en Google Maps y zonas de reparto en Lima</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="bg-amber-500/10 border border-amber-500/30 rounded-xl p-4 text-xs sm:text-sm text-amber-200 leading-relaxed">
+            <strong class="text-amber-300">✨ Pruébalo ahora:</strong> Toca cualquier botón verde <strong>"Pedir por WhatsApp"</strong> dentro del celular de muestra para ver el mensaje automático en acción.
+          </div>
+        </div>
+
+        <!-- Columna Derecha: Mockup de Smartphone -->
+        <div class="lg:col-span-6 flex justify-center">
+          <div class="w-full max-w-[370px] bg-slate-900 rounded-[2.5rem] p-3 border-[4px] border-slate-700 shadow-2xl shadow-black/60">
+            <!-- Pantalla interna del teléfono -->
+            <div class="bg-slate-50 text-slate-900 rounded-[2rem] overflow-hidden flex flex-col">
+              
+              <!-- Barra de navegador móvil -->
+              <div class="bg-slate-900 text-slate-300 px-4 py-2.5 flex items-center justify-between text-[11px] border-b border-slate-800">
+                <div class="flex items-center gap-1.5 truncate">
+                  <span class="text-emerald-400">🔒</span>
+                  <span id="phone-domain" class="font-medium text-white truncate">detallesnavidadlima.com</span>
+                </div>
+                <span class="bg-emerald-500/20 text-emerald-300 px-2 py-0.5 rounded-full text-[10px] font-bold shrink-0">
+                  SSL Activo
+                </span>
+              </div>
+
+              <!-- Banner superior del negocio demo -->
+              <div id="phone-banner" class="bg-gradient-to-br from-rose-700 via-red-700 to-rose-900 text-white p-4">
+                <div class="flex items-center justify-between gap-2 text-[10px] font-bold uppercase tracking-wider mb-1.5">
+                  <span id="phone-biz-tag" class="text-rose-200">DETALLES &amp; CANASTAS LIMA</span>
+                  <span class="bg-black/30 px-2 py-0.5 rounded-full text-amber-200">🚚 Delivery Hoy en Lima</span>
+                </div>
+                <h4 id="phone-biz-title" class="text-base font-extrabold leading-tight">
+                  Regalos, Juguetes y Canastas Navideñas
+                </h4>
+                <p id="phone-biz-sub" class="text-[11px] text-rose-100 mt-1">
+                  Pedidos por unidad y corporativos listos para entregar en toda Lima.
+                </p>
+              </div>
+
+              <!-- Subheader catálogo -->
+              <div class="px-4 py-2.5 bg-white border-b border-slate-200 flex items-center justify-between text-[11px]">
+                <span class="font-bold text-slate-500 uppercase tracking-wider">CATÁLOGO DE EJEMPLO</span>
+                <span class="text-emerald-600 font-bold flex items-center gap-1">
+                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span> Pedido Directo
+                </span>
+              </div>
+
+              <!-- Lista de productos con imagen -->
+              <div id="phone-products" class="p-3 space-y-3 bg-slate-100 max-h-[430px] overflow-y-auto phone-scroll">
+                <!-- Se renderiza con JS -->
+              </div>
+
+              <!-- Footer dentro del móvil -->
+              <div class="bg-white border-t border-slate-200 px-4 py-2.5 text-center text-[11px] text-slate-500 font-medium">
+                📍 Reparto a todo Lima Metropolitana y Callao
+              </div>
+
             </div>
+          </div>
+        </div>
 
-            <!-- Titular Principal -->
-            <h1 class="font-display font-extrabold text-3xl sm:text-5xl lg:text-[3.4rem] tracking-tight text-white leading-[1.14] mb-6">
-                Tu <span class="gold-gradient-text">Landing Page + Catálogo WhatsApp</span> lista en 48 horas.
-            </h1>
+      </div>
+    </div>
+  </section>
 
-            <!-- Subtítulo -->
-            <p class="text-slate-300 text-base sm:text-xl max-w-2xl mx-auto leading-relaxed mb-8">
-                Deja de perder clientes mandando fotos sueltas por chat. Vende más esta <strong>Navidad y Año Nuevo</strong> y arranca el <strong>2027</strong> con tu propio dominio <strong>.com</strong>, precios claros y pedidos directos a tu WhatsApp sin pagar comisiones.
+  <!-- Sección Paquete Express S/ 499 -->
+  <section id="paquete" class="py-14 sm:py-20 px-4 sm:px-6 border-t border-slate-800/80">
+    <div class="max-w-4xl mx-auto">
+      <div class="bg-gradient-to-b from-[#0f172a] to-[#0b1120] border border-emerald-500/30 rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
+        <div class="absolute top-0 right-0 bg-emerald-500 text-slate-950 text-xs font-extrabold px-4 py-1.5 rounded-bl-2xl uppercase tracking-wider">
+          ENTREGA EN 48 HORAS
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-7 space-y-4">
+            <span class="text-xs font-bold uppercase tracking-widest text-emerald-400">PAQUETE LANZAMIENTO TODO INCLUIDO</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white">
+              Tu Web + Catálogo WhatsApp lista para vender
+            </h2>
+            <p class="text-sm text-slate-300 leading-relaxed">
+              Ideal para emprendedores, tiendas, restaurantes, florerías y negocios locales en Lima que necesitan vender rápido sin complicarse con sistemas lentos.
             </p>
 
-            <!-- Botones CTA -->
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 sm:gap-4 mb-10">
-                <a href="https://wa.me/51925162436?text=Hola%20LeeDigitalPE,%20quiero%20mi%20Landing%20Page%20+%20Cat%C3%A1logo%20WhatsApp%20lista%20en%2048%20horas." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-base sm:text-lg px-7 py-4 rounded-2xl transition shadow-xl shadow-emerald-500/25 flex items-center justify-center gap-2.5">
-                    <i data-lucide="message-circle" class="w-5 h-5 fill-slate-950"></i>
-                    <span>Pedir mi Web por WhatsApp</span>
-                </a>
-                <a href="#demo" class="w-full sm:w-auto bg-slate-800/90 hover:bg-slate-800 text-white border border-slate-700 font-semibold text-base px-7 py-4 rounded-2xl transition flex items-center justify-center gap-2">
-                    <i data-lucide="smartphone" class="w-5 h-5 text-amber-400"></i>
-                    <span>Probar Simulador Móvil</span>
-                </a>
-            </div>
+            <ul class="space-y-2.5 text-sm text-slate-200 pt-2">
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span> Dominio propio <strong>.com</strong> por 1 año incluido
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span> Hosting de alta velocidad + Certificado de seguridad SSL
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span> Carga de hasta 15 productos con fotos, precios y descripción
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span> Botones de pedido directo a tu WhatsApp Business
+              </li>
+              <li class="flex items-center gap-2.5">
+                <span class="text-emerald-400 font-bold">✓</span> Diseño adaptado 100% a celulares y listo para Meta Ads
+              </li>
+            </ul>
+          </div>
 
-            <!-- Badges de confianza -->
-            <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slate-400">
-                <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Dominio .com propio incluido</span>
-                <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Cero comisiones (cobras por Yape/Plin)</span>
-                <span class="flex items-center gap-1.5"><i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i> Pagas 50% al iniciar y 50% al entregar</span>
+          <div class="md:col-span-5 bg-slate-900/90 border border-slate-800 rounded-2xl p-6 text-center">
+            <span class="text-xs text-slate-400 line-through">Precio regular: S/ 750</span>
+            <div class="my-2">
+              <span class="text-4xl sm:text-5xl font-extrabold text-white">S/ 499</span>
+              <span class="block text-xs text-emerald-400 font-semibold mt-1">Pago único • Sin mensualidades</span>
             </div>
+            <p class="text-xs text-slate-400 mb-5">
+              Arrancas con <strong>50% de adelanto (S/ 250)</strong> y pagas el saldo al ver tu web funcionando en vivo.
+            </p>
+            <button onclick="openMainWhatsApp('Hola LeeDigitalPE, quiero contratar el Paquete Express de S/ 499 (50% adelanto). Te envío el nombre de mi negocio:')" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold py-3.5 px-5 rounded-xl text-sm transition-all shadow-lg shadow-emerald-500/20 cursor-pointer">
+              Reservar mi cupo por WhatsApp
+            </button>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- 2. SIMULADOR INTERACTIVO DE TELÉFONO MÓVIL -->
-    <section id="demo" class="py-16 sm:py-24 bg-slate-950/70 border-y border-slate-800/80">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-3xl mx-auto mb-10">
-                <span class="text-amber-400 font-bold text-xs uppercase tracking-widest block mb-2">Simulador Interactivo en Vivo</span>
-                <h2 class="font-display font-bold text-2xl sm:text-4xl text-white mb-3">Mira cómo verán tu catálogo tus clientes desde su celular</h2>
-                <p class="text-slate-400 text-sm sm:text-base">Alterna entre los 4 rubros con mayor demanda de cierre de año en Perú y toca los botones de pedido:</p>
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-8 px-4 sm:px-6 text-center text-xs sm:text-sm text-slate-400">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-bold text-white">LeeDigitalPE</span>
+        <span>• Soluciones Web &amp; Catálogos WhatsApp en Lima, Perú</span>
+      </div>
+      <div>
+        <a href="https://www.leedigitalpe.com" class="text-emerald-400 hover:underline">www.leedigitalpe.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <button onclick="openMainWhatsApp('Hola LeeDigitalPE, vengo de tu web y quiero cotizar mi Landing Page + Catálogo WhatsApp en 48 horas.')" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-50 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-4 py-3 rounded-full shadow-2xl shadow-emerald-500/30 flex items-center gap-2 text-xs sm:text-sm transition-transform hover:scale-105 cursor-pointer">
+    <span class="text-base">💬</span>
+    <span>WhatsApp 48h</span>
+  </button>
+
+  <script>
+    const WHATSAPP_NUMBER = "51925162436";
+
+    const categoriesData = [
+      {
+        id: "regalos",
+        label: "🎁 Regalos y Canastas",
+        rubroTag: "OPTIMIZADO PARA VENTAS RÁPIDAS",
+        rubroTitle: "Ideal para cerrar regalos de última hora y canastas corporativas",
+        rubroDesc: "En diciembre nadie quiere esperar que le envíes 30 fotos por chat. Con tu catálogo ordenas tus boxes, juguetes y canastas por precio para que te compren en 1 minuto.",
+        domain: "detallesnavidadlima.com",
+        bannerGradient: "from-rose-700 via-red-700 to-rose-900",
+        bizTag: "DETALLES & CANASTAS LIMA",
+        bizTitle: "Regalos, Juguetes y Canastas Navideñas",
+        bizSub: "Pedidos por unidad y corporativos listos para entregar en Lima.",
+        items: [
+          {
+            badge: "Stock: 12 unid.",
+            badgeColor: "bg-emerald-100 text-emerald-800",
+            name: "Canasta Ejecutiva Gold",
+            desc: "Panetón artesanal + espumante + chocolates + nueces",
+            price: "S/ 149",
+            img: "https://images.unsplash.com/photo-1513885535751-8b9238bd345a?auto=format&fit=crop&w=300&q=80"
+          },
+          {
+            badge: "Entrega hoy",
+            badgeColor: "bg-amber-100 text-amber-800",
+            name: "Set Juguete Didáctico + Peluche",
+            desc: "Envuelto para regalo + tarjeta navideña incluida",
+            price: "S/ 75",
+            img: "https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=300&q=80"
+          },
+          {
+            badge: "Más vendido",
+            badgeColor: "bg-rose-100 text-rose-800",
+            name: "Box Dulce Navidad Personalizado",
+            desc: "Taza temática + brownies + chocotejas artesanales",
+            price: "S/ 55",
+            img: "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=300&q=80"
+          }
+        ]
+      },
+      {
+        id: "licores",
+        label: "🥂 Cenas y Licores",
+        rubroTag: "PEDIDOS EXPRESS Y DELIVERY NOCTURNO",
+        rubroTitle: "Perfecto para licorerías, catering y cenas de Nochebuena o Año Nuevo",
+        rubroDesc: "Muestra tus combos de bebidas, espumantes y cenas familiares con disponibilidad en tiempo real y recibe pedidos listos para despachar sin demoras.",
+        domain: "brindisycenaslima.com",
+        bannerGradient: "from-amber-700 via-yellow-800 to-stone-900",
+        bizTag: "LICORES & CATERING LIMA",
+        bizTitle: "Packs de Brindis y Cenas Festivas",
+        bizSub: "Delivery rápido en Lima Metropolitana y reservas para fiestas.",
+        items: [
+          {
+            badge: "Combo Fiesta",
+            badgeColor: "bg-amber-100 text-amber-800",
+            name: "Pack Brindis Año Nuevo VIP",
+            desc: "2 espumantes brut + copas + tabla de quesos maduros",
+            price: "S/ 165",
+            img: "https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=300&q=80"
+          },
+          {
+            badge: "Reserva hoy",
+            badgeColor: "bg-emerald-100 text-emerald-800",
+            name: "Cena Navideña Familiar (6 pers.)",
+            desc: "Pavo horneado + arroz árabe + ensalada + puré",
+            price: "S/ 240",
+            img: "https://images.unsplash.com/photo-1574672280600-4accfa5b6f98?auto=format&fit=crop&w=300&q=80"
+          },
+          {
+            badge: "Delivery 45 min",
+            badgeColor: "bg-sky-100 text-sky-800",
+            name: "Box Pisco & Cocktails Perú",
+            desc: "Pisco Quebranta + jarabe de goma + insumos chilcano",
+            price: "S/ 89",
+            img: "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=300&q=80"
+          }
+        ]
+      },
+      {
+        id: "ropa",
+        label: "👟 Ropa y Calzado",
+        rubroTag: "CATÁLOGO VISUAL CON TALLAS CLARAS",
+        rubroTitle: "Vende tus colecciones y outfits sin responder 100 veces el precio",
+        rubroDesc: "Exhibe tus modelos estrella con tallas disponibles y precio directo para que el cliente te escriba listo para transferir por Yape o Plin.",
+        domain: "urbanstyleperu.com",
+        bannerGradient: "from-indigo-700 via-blue-800 to-slate-900",
+        bizTag: "MODA & SNEAKERS LIMA",
+        bizTitle: "Colección Fin de Año & Verano",
+        bizSub: "Envíos el mismo día en Lima y despachos a todo el Perú.",
+        items: [
+          {
+            badge: "Tallas 38 a 43",
+            badgeColor: "bg-emerald-100 text-emerald-800",
+            name: "Zapatillas Urbanas Edición Pro",
+            desc: "Cuero sintético premium + plantilla memory foam",
+            price: "S/ 189",
+            img: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=300&q=80"
+          },
+          {
+            badge: "Últimas tallas",
+            badgeColor: "bg-amber-100 text-amber-800",
+            name: "Outfit Fiesta Blanco & Dorado",
+            desc: "Conjunto fresco ideal para recibir el Año Nuevo",
+            price: "S/ 129",
+            img: "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=300&q=80"
+          },
+          {
+            badge: "Pack x3",
+            badgeColor: "bg-indigo-100 text-indigo-800",
+            name: "Pack Polos Básicos Algodón Pima",
+            desc: "Tallas S, M, L • Colores negro, blanco y verde",
+            price: "S/ 99",
+            img: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=300&q=80"
+          }
+        ]
+      },
+      {
+        id: "tecnologia",
+        label: "🎧 Tecnología y Gadgets",
+        rubroTag: "CONFIANZA Y GARANTÍA AL INSTANTE",
+        rubroTitle: "Aumenta la confianza de compra con tu propio dominio .com",
+        rubroDesc: "En tecnología los clientes desconfían de páginas improvisadas. Una web con candado SSL y especificaciones claras multiplica tus cierres de venta.",
+        domain: "techstorelima.com",
+        bannerGradient: "from-emerald-700 via-teal-800 to-slate-900",
+        bizTag: "GADGETS & ACCESORIOS LIMA",
+        bizTitle: "Tecnología y Regalos Inteligentes",
+        bizSub: "Productos sellados con garantía y pago contra entrega en Lima.",
+        items: [
+          {
+            badge: "Garantía 1 año",
+            badgeColor: "bg-emerald-100 text-emerald-800",
+            name: "Smartwatch Deportivo AMOLED",
+            desc: "Llamadas Bluetooth + GPS + resistente al agua IP68",
+            price: "S/ 179",
+            img: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=300&q=80"
+          },
+          {
+            badge: "Envío Gratis",
+            badgeColor: "bg-amber-100 text-amber-800",
+            name: "Audífonos Inalámbricos ANC",
+            desc: "Cancelación activa de ruido + 30 horas de batería",
+            price: "S/ 139",
+            img: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=300&q=80"
+          },
+          {
+            badge: "Stock limitado",
+            badgeColor: "bg-sky-100 text-sky-800",
+            name: "Parlante Bluetooth Portátil 360°",
+            desc: "Sonido potente con bajos reforzados para reuniones",
+            price: "S/ 115",
+            img: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=300&q=80"
+          }
+        ]
+      }
+    ];
+
+    let activeCategoryId = "regalos";
+
+    function openMainWhatsApp(message) {
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    function orderSimulatedProduct(catId, itemIdx) {
+      const cat = categoriesData.find(c => c.id === catId);
+      if (!cat || !cat.items[itemIdx]) return;
+      const item = cat.items[itemIdx];
+      const msg = `Hola LeeDigitalPE, probé el simulador con el producto ${item.name} (${item.price}) y quiero una web así para mi negocio.`;
+      openMainWhatsApp(msg);
+    }
+
+    function renderCategoryTabs() {
+      const container = document.getElementById("category-tabs");
+      container.innerHTML = categoriesData.map(cat => {
+        const isActive = cat.id === activeCategoryId;
+        const activeClasses = isActive
+          ? "bg-amber-400 text-slate-950 font-extrabold shadow-lg shadow-amber-400/20 border-amber-300"
+          : "bg-slate-900/90 text-slate-300 hover:text-white hover:bg-slate-800 border-slate-700 font-semibold";
+        return `
+          <button type="button" onclick="selectCategory('${cat.id}')" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm border transition-all cursor-pointer ${activeClasses}">
+            ${cat.label}
+          </button>
+        `;
+      }).join("");
+    }
+
+    function selectCategory(id) {
+      activeCategoryId = id;
+      renderCategoryTabs();
+
+      const data = categoriesData.find(c => c.id === id);
+      if (!data) return;
+
+      document.getElementById("rubro-tag").textContent = data.rubroTag;
+      document.getElementById("rubro-title").textContent = data.rubroTitle;
+      document.getElementById("rubro-desc").textContent = data.rubroDesc;
+
+      document.getElementById("phone-domain").textContent = data.domain;
+      const banner = document.getElementById("phone-banner");
+      banner.className = `bg-gradient-to-br ${data.bannerGradient} text-white p-4 transition-all`;
+      document.getElementById("phone-biz-tag").textContent = data.bizTag;
+      document.getElementById("phone-biz-title").textContent = data.bizTitle;
+      document.getElementById("phone-biz-sub").textContent = data.bizSub;
+
+      const productsContainer = document.getElementById("phone-products");
+      productsContainer.innerHTML = data.items.map((item, idx) => `
+        <div class="bg-white rounded-xl p-3 border border-slate-200/90 shadow-sm">
+          <div class="flex gap-3 items-start">
+            <img 
+              src="${item.img}" 
+              alt="${item.name}" 
+              loading="lazy"
+              onerror="this.style.display='none'"
+              class="w-16 h-16 rounded-lg object-cover shrink-0 border border-slate-200 bg-slate-100"
+            />
+            <div class="flex-1 min-w-0">
+              <div class="flex items-center justify-between gap-1 mb-1">
+                <span class="inline-block px-2 py-0.5 rounded-md text-[10px] font-bold ${item.badgeColor}">
+                  ${item.badge}
+                </span>
+                <span class="text-xs font-extrabold text-slate-900 bg-amber-100 px-2 py-0.5 rounded-md">
+                  ${item.price}
+                </span>
+              </div>
+              <h5 class="text-xs font-extrabold text-slate-900 leading-snug truncate">
+                ${item.name}
+              </h5>
+              <p class="text-[11px] text-slate-500 leading-tight mt-0.5 line-clamp-2">
+                ${item.desc}
+              </p>
             </div>
-
-            <!-- Selector de 4 Rubros Reales -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2.5 sm:gap-3 max-w-4xl mx-auto mb-12" id="demo-tabs">
-                <button onclick="switchDemo('regalos')" data-tab="regalos" class="demo-tab-btn bg-amber-500 text-slate-950 font-bold px-4 py-3 rounded-xl text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg">
-                    <span>🎁</span> <span>Regalos y Canastas</span>
-                </button>
-                <button onclick="switchDemo('cenas')" data-tab="cenas" class="demo-tab-btn bg-slate-900 border border-slate-800 text-slate-300 hover:bg-slate-800 font-semibold px-4 py-3 rounded-xl text-xs sm:text-sm transition flex items-center justify-center gap-2">
-                    <span>🥂</span> <span>Cenas y Licores</span>
-                </button>
-                <button onclick="switchDemo('ropa')" data-tab="ropa" class="demo-tab-btn bg-slate-900 border border-slate-800 text-slate-300 hover:bg-slate-800 font-semibold px-4 py-3 rounded-xl text-xs sm:text-sm transition flex items-center justify-center gap-2">
-                    <span>👗</span> <span>Ropa y Calzado</span>
-                </button>
-                <button onclick="switchDemo('tech')" data-tab="tech" class="demo-tab-btn bg-slate-900 border border-slate-800 text-slate-300 hover:bg-slate-800 font-semibold px-4 py-3 rounded-xl text-xs sm:text-sm transition flex items-center justify-center gap-2">
-                    <span>🎧</span> <span>Tecnología y Gadgets</span>
-                </button>
-            </div>
-
-            <!-- Contenedor del Mockup + Guía rápida -->
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
-                <!-- Columna Izquierda: Explicación orientada al rubro -->
-                <div class="lg:col-span-5 space-y-5 order-2 lg:order-1">
-                    <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-2xl">
-                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-400 block mb-1">Optimizado para ventas rápidas</span>
-                        <h3 id="rubro-headline" class="font-display font-bold text-white text-lg mb-2">Ideal para cerrar regalos de última hora y canastas corporativas</h3>
-                        <p id="rubro-desc" class="text-slate-400 text-sm leading-relaxed">Tus clientes entran desde tus estados de WhatsApp, Instagram o TikTok, eligen su pack con precio claro y te escriben listos para pagar.</p>
-                    </div>
-
-                    <div class="bg-slate-900/90 border border-slate-800 p-5 rounded-2xl space-y-3">
-                        <h4 class="font-bold text-white text-sm flex items-center gap-2">
-                            <i data-lucide="zap" class="w-4 h-4 text-amber-400"></i>
-                            <span>Lo que incluye tu vitrina móvil:</span>
-                        </h4>
-                        <ul class="space-y-2 text-xs sm:text-sm text-slate-300">
-                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Etiquetas de stock disponible y delivery hoy</li>
-                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Precios en Soles (S/) visibles sin rodeos</li>
-                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Botón individual hacia tu WhatsApp por producto</li>
-                            <li class="flex items-center gap-2"><span class="text-emerald-400">✓</span> Enlace a Google Maps y zonas de reparto</li>
-                        </ul>
-                    </div>
-
-                    <div class="p-4 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-xs sm:text-sm text-amber-200 flex items-start gap-3">
-                        <i data-lucide="mouse-pointer-click" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5"></i>
-                        <span><strong>Pruébalo ahora:</strong> Toca cualquier botón verde <em>"Pedir por WhatsApp"</em> dentro del celular de muestra para ver el mensaje automático en acción.</span>
-                    </div>
-                </div>
-
-                <!-- Columna Derecha: Smartphone Simulador -->
-                <div class="lg:col-span-7 flex justify-center order-1 lg:order-2">
-                    <div class="w-full max-w-[375px] bg-slate-950 rounded-[2.6rem] p-3 border-[5px] border-slate-800 phone-shadow relative">
-                        <!-- Altavoz / Notch -->
-                        <div class="w-28 h-5 bg-slate-900 rounded-b-2xl mx-auto mb-1 flex items-center justify-center">
-                            <div class="w-10 h-1 bg-slate-700 rounded-full"></div>
-                        </div>
-
-                        <!-- Barra URL simulada -->
-                        <div class="bg-slate-900 rounded-t-2xl px-3.5 py-2 flex items-center justify-between border-b border-slate-800 text-[11px] text-slate-400">
-                            <span class="flex items-center gap-1.5 text-emerald-400 font-medium">
-                                <i data-lucide="lock" class="w-3 h-3"></i>
-                                <span id="mock-url">detallesnavidadlima.com</span>
-                            </span>
-                            <span class="bg-slate-800 text-slate-300 px-2 py-0.5 rounded text-[10px]">SSL Activo</span>
-                        </div>
-
-                        <!-- Pantalla Interna Dinámica -->
-                        <div id="phone-screen" class="bg-slate-50 text-slate-900 rounded-b-[1.9rem] overflow-hidden transition-all duration-300">
-                            <!-- Renderizado vía JS -->
-                        </div>
-                    </div>
-                </div>
-            </div>
+          </div>
+          <button type="button" onclick="orderSimulatedProduct('${data.id}', ${idx})" class="mt-2.5 w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-1.5 px-3 rounded-lg text-[11px] flex items-center justify-center gap-1.5 transition-colors cursor-pointer">
+            <span>💬</span> Pedir por WhatsApp
+          </button>
         </div>
-    </section>
+      `).join("");
+    }
 
-    <!-- 3. SECCIÓN DE BENEFICIOS CLAVE -->
-    <section class="py-16 sm:py-24">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <span class="text-emerald-400 font-bold text-xs uppercase tracking-widest block mb-2">Ventajas reales para tu negocio</span>
-                <h2 class="font-display font-bold text-2xl sm:text-4xl text-white mb-3">Diseñada para convertir visitas en ventas reales</h2>
-                <p class="text-slate-400 text-sm sm:text-base">Sin plataformas lentas ni comisiones ocultas. Todo pensado para el comprador peruano desde su celular.</p>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-                <!-- Beneficio 1 -->
-                <div class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/40 rounded-3xl p-6 transition">
-                    <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center mb-4">
-                        <i data-lucide="wallet" class="w-6 h-6"></i>
-                    </div>
-                    <h3 class="font-display font-bold text-lg text-white mb-2">Sin comisiones por venta</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        El 100% de cada venta va directo a tu bolsillo. El cliente te escribe por WhatsApp y te paga por <strong>Yape, Plin o transferencia</strong>.
-                    </p>
-                </div>
-
-                <!-- Beneficio 2 -->
-                <div class="bg-slate-900/90 border border-slate-800 hover:border-amber-500/40 rounded-3xl p-6 transition">
-                    <div class="w-12 h-12 rounded-2xl bg-amber-500/15 text-amber-400 flex items-center justify-center mb-4">
-                        <i data-lucide="zap" class="w-6 h-6"></i>
-                    </div>
-                    <h3 class="font-display font-bold text-lg text-white mb-2">Carga ultra rápida en celular</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Abre en menos de 1 segundo incluso con datos móviles 4G, evitando que tus clientes de Instagram, TikTok o Facebook abandonen la página.
-                    </p>
-                </div>
-
-                <!-- Beneficio 3 -->
-                <div class="bg-slate-900/90 border border-slate-800 hover:border-sky-500/40 rounded-3xl p-6 transition">
-                    <div class="w-12 h-12 rounded-2xl bg-sky-500/15 text-sky-400 flex items-center justify-center mb-4">
-                        <i data-lucide="globe" class="w-6 h-6"></i>
-                    </div>
-                    <h3 class="font-display font-bold text-lg text-white mb-2">Dominio .com propio</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Proyecta confianza inmediata con tu propio nombre en internet (ej. <em>tunegocio.com</em>) y candado de seguridad SSL activo todo el año.
-                    </p>
-                </div>
-
-                <!-- Beneficio 4 -->
-                <div class="bg-slate-900/90 border border-slate-800 hover:border-rose-500/40 rounded-3xl p-6 transition">
-                    <div class="w-12 h-12 rounded-2xl bg-rose-500/15 text-rose-400 flex items-center justify-center mb-4">
-                        <i data-lucide="map-pin" class="w-6 h-6"></i>
-                    </div>
-                    <h3 class="font-display font-bold text-lg text-white mb-2">Ubicación Google Maps</h3>
-                    <p class="text-slate-400 text-sm leading-relaxed">
-                        Integramos el enlace directo a tu local o punto de recojo en Google Maps junto con tus distritos y tarifas de delivery en Lima.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 4. SECCIÓN DE PRECIO CLARO Y TRANSPARENTE -->
-    <section id="precio" class="py-16 sm:py-24 bg-slate-950/70 border-y border-slate-800/80">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6">
-            <div class="bg-gradient-to-b from-slate-900 to-slate-950 border-2 border-amber-500/50 rounded-3xl p-6 sm:p-10 shadow-2xl relative overflow-hidden">
-                <!-- Etiqueta Superior -->
-                <div class="inline-flex items-center gap-2 bg-amber-500 text-slate-950 font-extrabold text-xs uppercase tracking-wider px-3.5 py-1.5 rounded-full mb-5">
-                    <span>🎄 Paquete Todo Incluido • Entrega en 48h</span>
-                </div>
-
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pb-8 border-b border-slate-800">
-                    <div class="lg:col-span-7">
-                        <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white mb-2">Landing Page Profesional + Catálogo WhatsApp</h2>
-                        <p class="text-slate-400 text-sm sm:text-base">Inversión única por 1 año completo. Sin mensualidades ni costos ocultos para que vendas en fiestas y todo el 2027.</p>
-                    </div>
-
-                    <!-- Caja de Precio Principal S/ 499 -->
-                    <div class="lg:col-span-5 bg-slate-950/95 border border-slate-800 rounded-2xl p-5">
-                        <div class="flex items-center justify-between mb-1.5">
-                            <span class="text-xs font-bold uppercase tracking-wider text-emerald-400">Pago Único (1 Año)</span>
-                            <span class="text-xs text-slate-500 line-through">Normal S/ 750</span>
-                        </div>
-                        <div class="flex items-baseline gap-1.5 mb-2">
-                            <span class="text-2xl font-bold text-amber-400">S/</span>
-                            <span class="font-display font-extrabold text-5xl text-white">499</span>
-                        </div>
-                        <p class="text-xs text-slate-300 leading-relaxed">
-                            Inicias hoy con solo <strong>50% (S/ 249.50)</strong> y pagas el 50% restante contra entrega funcionando.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Lista de entregables exactos -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-8 text-sm text-slate-200">
-                    <div class="flex items-start gap-3">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
-                        <span><strong>Dominio .com propio por 1 año</strong> registrado a nombre de tu marca (ej. <em>tunegocio.com</em>).</span>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
-                        <span><strong>Candado de seguridad SSL + Hosting</strong> veloz activo durante todo el año sin pagos mensuales.</span>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
-                        <span><strong>Catálogo de hasta 12 productos o combos</strong> con foto, descripción, precio en Soles y etiqueta de stock.</span>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
-                        <span><strong>Botón de pedido directo a WhatsApp</strong> en cada producto con mensaje prellenado listo para cerrar.</span>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
-                        <span><strong>Enlace a Google Maps</strong> y sección de medios de pago (Yape, Plin, bancos) y zonas de reparto.</span>
-                    </div>
-                    <div class="flex items-start gap-3">
-                        <i data-lucide="check-circle-2" class="w-5 h-5 text-emerald-400 shrink-0 mt-0.5"></i>
-                        <span><strong>1 ronda de ajustes incluida</strong> antes de publicar para dejar textos, fotos y precios a tu gusto.</span>
-                    </div>
-                </div>
-
-                <!-- Nota transparente de opción básica S/ 350 -->
-                <div class="bg-slate-900/90 border border-slate-800 rounded-2xl p-4 mb-6 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm text-slate-300">
-                    <div class="flex items-start sm:items-center gap-3">
-                        <i data-lucide="info" class="w-5 h-5 text-amber-400 shrink-0 mt-0.5 sm:mt-0"></i>
-                        <span><strong>¿Buscas una opción más económica?</strong> También contamos con una <strong>opción básica desde S/ 350</strong> (pago único, con enlace web estándar sin dominio .com propio).</span>
-                    </div>
-                </div>
-
-                <a href="#reservar" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-base sm:text-lg py-4 rounded-2xl transition shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2">
-                    <span>Reservar mi cupo de 48h ahora</span>
-                    <i data-lucide="arrow-right" class="w-5 h-5"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. FORMULARIO INTERACTIVO DE RESERVA RÁPIDA -->
-    <section id="reservar" class="py-16 sm:py-24">
-        <div class="max-w-xl mx-auto px-4 sm:px-6">
-            <div class="text-center mb-8">
-                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/15 border border-amber-500/30 text-amber-300 text-xs font-bold mb-3">
-                    🔥 Quedan <span id="form-spots">4</span> cupos de entrega rápida esta semana
-                </div>
-                <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mb-2">Reserva tu Landing Page en 48h</h2>
-                <p class="text-slate-400 text-sm">Escribe el nombre de tu negocio y selecciona tu rubro. Se abrirá tu WhatsApp con el mensaje listo para empezar hoy mismo.</p>
-            </div>
-
-            <form id="lead-form" class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-5 shadow-2xl">
-                <div>
-                    <label for="businessName" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Nombre de tu negocio o marca</label>
-                    <input type="text" id="businessName" required placeholder="Ej. Canastas Gourmet Lima / Boutique Aura / TechStore" class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 text-sm outline-none transition">
-                </div>
-
-                <div>
-                    <label for="businessCategory" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Rubro de tu negocio</label>
-                    <select id="businessCategory" required class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3.5 text-white text-sm outline-none transition">
-                        <option value="Regalos y Canastas">🎁 Regalos y Canastas</option>
-                        <option value="Cenas y Licores">🥂 Cenas y Licores</option>
-                        <option value="Ropa y Calzado">👗 Ropa y Calzado</option>
-                        <option value="Tecnología y Gadgets">🎧 Tecnología y Gadgets</option>
-                        <option value="Servicios / Otro rubro">🏪 Servicios / Otro rubro</option>
-                    </select>
-                </div>
-
-                <div>
-                    <label for="planChoice" class="block text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Plan elegido</label>
-                    <select id="planChoice" class="w-full bg-slate-950 border border-slate-700 focus:border-emerald-500 rounded-xl px-4 py-3.5 text-white text-sm outline-none transition">
-                        <option value="Paquete Todo Incluido S/ 499 (Dominio .com propio + SSL)">Paquete Todo Incluido — S/ 499 (Dominio .com propio)</option>
-                        <option value="Opción Básica S/ 350 (Sin dominio propio)">Opción Básica — S/ 350 (Enlace estándar)</option>
-                    </select>
-                </div>
-
-                <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-base py-4 rounded-xl transition shadow-lg shadow-emerald-500/25 flex items-center justify-center gap-2.5">
-                    <i data-lucide="message-circle" class="w-5 h-5 fill-slate-950"></i>
-                    <span>Continuar en WhatsApp (+51 925 162 436)</span>
-                </button>
-                <p class="text-center text-xs text-slate-500">Atención directa en Lima y todo el Perú • Respuesta inmediata</p>
-            </form>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="py-8 bg-brand-dark border-t border-slate-900 text-center text-xs text-slate-500 px-4">
-        <p class="mb-1 text-slate-300 font-semibold">LeeDigitalPE — leedigitalpe.com</p>
-        <p class="mb-1">Landing Pages Express y Soluciones Web para Negocios en Lima, Perú • WhatsApp: +51 925 162 436</p>
-        <p>© 2026 - 2027 LeeDigitalPE. Todos los derechos reservados.</p>
-    </footer>
-
-    <!-- Botón Flotante de WhatsApp -->
-    <a href="https://wa.me/51925162436?text=Hola%20LeeDigitalPE,%20quiero%20informaci%C3%B3n%20para%20tener%20mi%20Landing%20Page%20en%2048%20horas." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp" class="fixed bottom-5 right-5 z-40 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold px-4 py-3.5 rounded-full shadow-2xl shadow-emerald-500/30 flex items-center gap-2 transition transform hover:scale-105">
-        <i data-lucide="message-circle" class="w-6 h-6 fill-slate-950"></i>
-        <span class="hidden sm:inline text-sm">WhatsApp 48h</span>
-    </a>
-
-    <!-- Script Interactivo -->
-    <script>
-        lucide.createIcons();
-
-        const WHATSAPP_NUMBER = '51925162436';
-
-        // Datos de los 4 giros reales de alta demanda en Perú
-        const demoData = {
-            regalos: {
-                url: 'detallesnavidadlima.com',
-                storeName: 'Detalles & Canastas Lima',
-                bannerBg: 'from-rose-800 via-red-800 to-amber-800',
-                badge: '🎄 Delivery Express Hoy en Lima',
-                title: 'Regalos, Juguetes y Canastas Navideñas',
-                subtitle: 'Pedidos por unidad y corporativos listos para entregar antes del 24.',
-                rubroHeadline: 'Ideal para cerrar regalos de última hora y canastas corporativas',
-                rubroDesc: 'En diciembre nadie quiere esperar que le envíes 30 fotos por chat. Con tu catálogo ordenas tus boxes, juguetes y canastas por precio para que te compren en 1 minuto.',
-                items: [
-                    { name: 'Canasta Ejecutiva Gold', desc: 'Panetón artesanal + espumante + chocolates + nueces', price: 'S/ 149', tag: 'Stock: 12 unid.' },
-                    { name: 'Set Juguete Didáctico + Peluche', desc: 'Envuelto para regalo + tarjeta navideña incluida', price: 'S/ 75', tag: 'Entrega hoy' },
-                    { name: 'Box Dulce Navidad Personalizado', desc: 'Taza temática + brownies + chocotejas', price: 'S/ 55', tag: 'Más vendido' }
-                ],
-                location: 'Reparto a todo Lima Metropolitana y Callao'
-            },
-            cenas: {
-                url: 'saborfestivo-lima.com',
-                storeName: 'Sabor Festivo Catering & Licores',
-                bannerBg: 'from-amber-800 via-orange-900 to-stone-900',
-                badge: '🥂 Reservas Navidad y Año Nuevo',
-                title: 'Cenas Navideñas, Panetones y Packs de Brindis',
-                subtitle: 'Asegura tu cena lista para servir o tu pack de celebración sin hacer colas.',
-                rubroHeadline: 'Perfecto para tomar reservas con adelanto antes del 24 y 31',
-                rubroDesc: 'Muestra tus combos familiares, pavo o chancho al horno, panetones artesanales y packs de espumantes con horarios claros de entrega programada.',
-                items: [
-                    { name: 'Cena Familiar (6 personas)', desc: 'Pavo horneado + arroz árabe + ensalada + puré', price: 'S/ 260', tag: 'Últimos cupos' },
-                    { name: 'Pack Brindis Año Nuevo', desc: '2 Espumantes Brut + 1 Whisky + hielo y vasos', price: 'S/ 185', tag: 'Delivery 24h' },
-                    { name: 'Panetón Artesanal + Chocolate', desc: '1 kg con frutos secos + tableta cacao Cusco', price: 'S/ 48', tag: 'Stock fresco' }
-                ],
-                location: 'Recojo en Surco o delivery programado'
-            },
-            ropa: {
-                url: 'auraboutique-lima.com',
-                storeName: 'Aura Boutique & Calzado',
-                bannerBg: 'from-amber-600 via-yellow-700 to-stone-900',
-                badge: '✨ Colección Fiestas & Verano 2027',
-                title: 'Outfits de Fin de Año, Calzado y Prendas Amarillas',
-                subtitle: 'Estrena en Navidad, recibe el 2027 con estilo y úsalo todo el verano.',
-                rubroHeadline: 'Acelera ventas de moda mostrando tallas disponibles al instante',
-                rubroDesc: 'Evita responder "¿qué talla queda?" cien veces al día. Muestra tus outfits de fiesta, calzado y prendas amarillas de Año Nuevo con tallas visibles y envío rápido.',
-                items: [
-                    { name: 'Vestido Satinado Gala Fiesta', desc: 'Colores dorado, negro y rojo • Tallas S, M, L', price: 'S/ 119', tag: 'Envío Express' },
-                    { name: 'Sandalias Taco Plataforma', desc: 'Cuero vegano acabado metálico • Tallas 35 al 39', price: 'S/ 135', tag: 'Pocas unidades' },
-                    { name: 'Pack Cábala Año Nuevo 2027', desc: 'Top amarillo + accesorios dorados de regalo', price: 'S/ 69', tag: 'Tendencia 31 Dic' }
-                ],
-                location: 'Tienda en Jesús María • Envíos a todo el Perú'
-            },
-            tech: {
-                url: 'zonagadget-peru.com',
-                storeName: 'ZonaGadget Perú',
-                bannerBg: 'from-sky-900 via-slate-900 to-emerald-950',
-                badge: '⚡ Entrega Same-Day en Lima',
-                title: 'Smartwatches, Audio y Regalos Tech con Garantía',
-                subtitle: 'El regalo ideal para sorprender esta Navidad sin esperar envíos del extranjero.',
-                rubroHeadline: 'Genera confianza inmediata para vender tecnología y accesorios',
-                rubroDesc: 'Los compradores de regalos tecnológicos buscan garantía y entrega rápida antes del 24. Tu catálogo muestra especificaciones clave, garantía y pago contraentrega o Yape.',
-                items: [
-                    { name: 'Smartwatch Ultra Serie 9 + Correas', desc: 'Llamadas Bluetooth, resistente al agua + 2 correas', price: 'S/ 149', tag: 'Garantía 6 meses' },
-                    { name: 'Audífonos Inalámbricos ANC Pro', desc: 'Cancelación de ruido + estuche carga rápida', price: 'S/ 110', tag: 'Entrega hoy' },
-                    { name: 'Parlante Portátil RGB Fiesta', desc: 'Batería 12 horas + resistente a salpicaduras', price: 'S/ 129', tag: 'Ideal Año Nuevo' }
-                ],
-                location: 'Entrega hoy mismo en Lima • Pago contraentrega'
-            }
-        };
-
-        // Cambiar rubro en el simulador móvil
-        function switchDemo(key) {
-            const data = demoData[key];
-            if (!data) return;
-
-            document.querySelectorAll('.demo-tab-btn').forEach(btn => {
-                if (btn.dataset.tab === key) {
-                    btn.className = 'demo-tab-btn bg-amber-500 text-slate-950 font-bold px-4 py-3 rounded-xl text-xs sm:text-sm transition flex items-center justify-center gap-2 shadow-lg';
-                } else {
-                    btn.className = 'demo-tab-btn bg-slate-900 border border-slate-800 text-slate-300 hover:bg-slate-800 font-semibold px-4 py-3 rounded-xl text-xs sm:text-sm transition flex items-center justify-center gap-2';
-                }
-            });
-
-            document.getElementById('rubro-headline').textContent = data.rubroHeadline;
-            document.getElementById('rubro-desc').textContent = data.rubroDesc;
-            document.getElementById('mock-url').textContent = data.url;
-
-            const screen = document.getElementById('phone-screen');
-            screen.innerHTML = `
-                <div class="bg-gradient-to-br ${data.bannerBg} text-white p-4 text-left">
-                    <div class="flex items-center justify-between mb-2">
-                        <span class="text-[10px] font-bold uppercase tracking-wider text-white/90">${data.storeName}</span>
-                        <span class="bg-black/30 backdrop-blur-sm text-[9px] font-bold px-2 py-0.5 rounded-full">${data.badge}</span>
-                    </div>
-                    <h4 class="font-display font-extrabold text-base leading-tight mb-1">${data.title}</h4>
-                    <p class="text-white/85 text-[11px] leading-snug">${data.subtitle}</p>
-                </div>
-
-                <div class="p-3.5 space-y-2.5 bg-slate-100">
-                    <div class="flex items-center justify-between">
-                        <p class="text-[10px] font-bold uppercase tracking-wider text-slate-500">Catálogo de Ejemplo</p>
-                        <span class="text-[10px] font-semibold text-emerald-700">● Pedido Directo</span>
-                    </div>
-
-                    ${data.items.map(item => {
-                        const demoMsg = `Hola LeeDigitalPE, probé la demo de "${data.storeName}" (${item.name} - ${item.price}) y quiero una web así para mi negocio.`;
-                        const demoWaUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(demoMsg)}`;
-                        return `
-                        <div class="bg-white p-2.5 rounded-xl border border-slate-200/90 shadow-sm">
-                            <div class="flex items-start justify-between gap-2 mb-1.5">
-                                <div>
-                                    <span class="inline-block bg-emerald-50 text-emerald-700 border border-emerald-200 text-[9px] font-bold px-1.5 py-0.5 rounded mb-1">${item.tag}</span>
-                                    <p class="font-bold text-slate-900 text-xs leading-tight">${item.name}</p>
-                                    <p class="text-[10px] text-slate-500 leading-snug mt-0.5">${item.desc}</p>
-                                </div>
-                                <span class="bg-amber-100 text-amber-950 font-extrabold text-xs px-2 py-1 rounded-lg shrink-0">${item.price}</span>
-                            </div>
-                            <a href="${demoWaUrl}" target="_blank" rel="noopener noreferrer" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[11px] py-1.5 rounded-lg transition flex items-center justify-center gap-1">
-                                <span>💬</span>
-                                <span>Pedir por WhatsApp</span>
-                            </a>
-                        </div>
-                        `;
-                    }).join('')}
-
-                    <div class="flex items-center gap-1.5 text-[10px] text-slate-600 pt-0.5 px-1">
-                        <span>📍</span>
-                        <span>${data.location}</span>
-                    </div>
-                </div>
-            `;
-        }
-
-        // Inicializar simulador con el primer rubro
-        switchDemo('regalos');
-
-        // Formulario rápido que abre directamente WhatsApp con mensaje pre-redactado
-        document.getElementById('lead-form').addEventListener('submit', function(e) {
-            e.preventDefault();
-            const biz = document.getElementById('businessName').value.trim();
-            const cat = document.getElementById('businessCategory').value;
-            const plan = document.getElementById('planChoice').value;
-
-            if (!biz) return;
-
-            document.getElementById('top-spots').textContent = '3';
-            document.getElementById('form-spots').textContent = '3';
-
-            const messageText = `Hola LeeDigitalPE, quiero reservar mi cupo de Landing Page + Catálogo WhatsApp en 48h.\n\n• Negocio: ${biz}\n• Rubro: ${cat}\n• Plan: ${plan}\n\n¿Cómo iniciamos hoy?`;
-            const waUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(messageText)}`;
-
-            window.open(waUrl, '_blank', 'noopener,noreferrer');
-        });
-    </script>
+    // Inicializar vista por defecto
+    selectCategory("regalos");
+  </script>
 </body>
 </html>
